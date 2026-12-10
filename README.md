@@ -1,7 +1,7 @@
 *This project has been created as part of the 42 curriculum by tmalpert.*
 
 <p align="center">
-  <img src="banner/RAG Against the Machine.png" alt="RAG Against the Machine" width="100%">
+  <img src="docs/assets/RAG Against the Machine.png" alt="RAG Against the Machine" width="100%">
 </p>
 
 
